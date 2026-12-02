@@ -1,0 +1,77 @@
+week_ending,scope,scope_value,beds,median_rent,p25,p75,mean_rent
+2026-11-01,metro,Greater Boston,0,2195,1995,2403,2283
+2026-11-01,metro,Greater Boston,1,2520,2250,2995,2687
+2026-11-01,metro,Greater Boston,2,3050,2700,3600,3324
+2026-11-01,metro,Greater Boston,3,3600,3150,4500,3984
+2026-11-01,metro,Greater Boston,4+,5000,4000,6650,5565
+2026-11-01,neighborhood,Allston,0,1995,1956,2115,2037
+2026-11-01,neighborhood,Allston,1,2375,2200,2500,2363
+2026-11-01,neighborhood,Allston,2,2830,2770,3100,3013
+2026-11-01,neighborhood,Allston,3,3400,2946,4025,3548
+2026-11-01,neighborhood,Allston,4+,5195,4500,6000,5231
+2026-11-01,neighborhood,Back Bay,0,2400,2195,2825,2953
+2026-11-01,neighborhood,Back Bay,1,3200,3000,3650,3430
+2026-11-01,neighborhood,Back Bay,2,4400,4000,6700,5721
+2026-11-01,neighborhood,Beacon Hill,1,3000,2550,3200,2970
+2026-11-01,neighborhood,Beacon Hill,2,4000,3238,4621,3966
+2026-11-01,neighborhood,Boston,0,2195,1995,2400,2295
+2026-11-01,neighborhood,Boston,1,2500,2295,3000,2713
+2026-11-01,neighborhood,Boston,2,3000,2700,3600,3377
+2026-11-01,neighborhood,Boston,3,3550,3095,4500,3941
+2026-11-01,neighborhood,Boston,4+,4995,3900,6600,5372
+2026-11-01,neighborhood,Brighton,0,2000,1975,2100,2063
+2026-11-01,neighborhood,Brighton,1,2300,2200,2500,2390
+2026-11-01,neighborhood,Brighton,2,2800,2650,3050,2928
+2026-11-01,neighborhood,Brighton,3,3435,3000,3981,3538
+2026-11-01,neighborhood,Brighton,4+,4950,4000,6000,5137
+2026-11-01,neighborhood,Brookline,0,2000,1913,2450,2168
+2026-11-01,neighborhood,Brookline,1,2995,2650,3300,3039
+2026-11-01,neighborhood,Brookline,2,3400,3100,3828,3644
+2026-11-01,neighborhood,Brookline,3,4963,4150,5500,5006
+2026-11-01,neighborhood,Brookline,4+,6000,4950,6225,5915
+2026-11-01,neighborhood,Cambridge,0,2150,2050,2506,2248
+2026-11-01,neighborhood,Cambridge,1,2750,2600,3173,2851
+2026-11-01,neighborhood,Cambridge,2,3500,3025,4025,3587
+2026-11-01,neighborhood,Cambridge,3,4500,3600,5175,4634
+2026-11-01,neighborhood,Cambridge,4+,6500,4838,8800,7358
+2026-11-01,neighborhood,Coolidge Corner,1,3050,2525,3550,3051
+2026-11-01,neighborhood,Coolidge Corner,2,3450,3200,3958,3668
+2026-11-01,neighborhood,Coolidge Corner,3,4500,3950,5200,4652
+2026-11-01,neighborhood,Coolidge Corner,4+,6250,4800,6999,6176
+2026-11-01,neighborhood,Dorchester,1,2366,2275,2450,2388
+2026-11-01,neighborhood,Dorchester,2,2750,2500,3005,2778
+2026-11-01,neighborhood,Dorchester,3,3300,2950,3600,3357
+2026-11-01,neighborhood,Dorchester,4+,3800,3596,4475,3912
+2026-11-01,neighborhood,East Boston,1,2200,1995,2950,2410
+2026-11-01,neighborhood,East Boston,2,2800,2495,3400,2920
+2026-11-01,neighborhood,East Boston,3,2900,2800,3800,3299
+2026-11-01,neighborhood,Fenway,0,2298,2195,2469,2316
+2026-11-01,neighborhood,Fenway,1,2795,2585,2973,2889
+2026-11-01,neighborhood,Fenway,2,3500,3200,3695,3502
+2026-11-01,neighborhood,Fenway,3,4695,3750,5200,4579
+2026-11-01,neighborhood,Hyde Park,2,2525,2488,2769,2651
+2026-11-01,neighborhood,Jamaica Plain,1,2350,2250,2525,2355
+2026-11-01,neighborhood,Jamaica Plain,2,3000,2650,3250,2993
+2026-11-01,neighborhood,Jamaica Plain,3,3300,3000,3500,3330
+2026-11-01,neighborhood,Jamaica Plain,4+,4195,3923,4725,4158
+2026-11-01,neighborhood,Mattapan,3,3275,3075,3400,3240
+2026-11-01,neighborhood,Mission Hill,0,2100,2019,2313,2165
+2026-11-01,neighborhood,Mission Hill,1,2550,2313,3210,2694
+2026-11-01,neighborhood,Mission Hill,2,3000,2700,3195,3069
+2026-11-01,neighborhood,Mission Hill,3,4800,4095,5200,4631
+2026-11-01,neighborhood,Mission Hill,4+,6800,5600,7890,6788
+2026-11-01,neighborhood,North End,2,3200,2953,3525,3595
+2026-11-01,neighborhood,Roslindale,2,2900,2625,3150,2900
+2026-11-01,neighborhood,Roxbury,2,2900,2599,3200,3078
+2026-11-01,neighborhood,Roxbury,3,3390,2938,3900,3418
+2026-11-01,neighborhood,Roxbury,4+,4395,3395,5000,4641
+2026-11-01,neighborhood,Somerville,1,2450,2200,2613,2408
+2026-11-01,neighborhood,Somerville,2,3000,2796,3487,3178
+2026-11-01,neighborhood,Somerville,3,3550,3225,4175,3703
+2026-11-01,neighborhood,Somerville,4+,4500,4000,5900,5018
+2026-11-01,neighborhood,South Boston,1,2850,2600,3311,3021
+2026-11-01,neighborhood,South Boston,2,4000,3600,4800,4580
+2026-11-01,neighborhood,South Boston,3,4750,4088,5375,5042
+2026-11-01,neighborhood,South End,1,3300,2900,3975,3418
+2026-11-01,neighborhood,South End,2,4205,3700,4975,4931
+2026-11-01,neighborhood,South End,3,5200,4875,5775,5768
